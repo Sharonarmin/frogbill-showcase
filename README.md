@@ -6,7 +6,7 @@ FrogBill is a SaaS I designed, built and run on my own. It helps small service b
 
 > The source code is private because FrogBill is a live product with paying users. This repository explains what I built and how it works. I'm happy to walk through the code in an interview.
 
-![FrogBill dashboard](screenshots/dashboard.png)
+![FrogBill dashboard](dashboard.png)
 
 ## What it does
 
@@ -23,11 +23,11 @@ FrogBill is a SaaS I designed, built and run on my own. It helps small service b
 
 | Invoice editor | Invoice templates |
 | --- | --- |
-| ![Invoice editor](screenshots/invoice-editor.png) | ![Templates](screenshots/templates.png) |
+| ![Invoice editor](invoice-editor.png) | ![Templates](templates.png) |
 
 | Technician app | Maintenance contracts |
 | --- | --- |
-| ![Technician app](screenshots/technician-app.png) | ![AMC schedule](screenshots/amc.png) |
+| ![Technician app](technician-app.png) | ![AMC schedule](amc.png) |
 
 ## Tech stack
 
